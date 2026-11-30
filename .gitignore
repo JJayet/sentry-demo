@@ -1,0 +1,11 @@
+.env
+**/.env
+!**/.env.example
+back/bin/
+back/obj/
+back/*.db*
+front/node_modules/
+front/dist/
+front/.angular/
+front/src/environments/sentry-env.ts
+.DS_Store
