@@ -1,0 +1,47 @@
+{
+  "id": "sentry-demo",
+  "compose": "compose.yaml",
+  "port": 5080,
+  "steps": [
+    {
+      "name": "start",
+      "run": [
+        "docker",
+        "compose",
+        "-p",
+        "{project}",
+        "-f",
+        "{compose}",
+        "up",
+        "--build",
+        "-d",
+        "--wait"
+      ]
+    }
+  ],
+  "readiness": {
+    "path": "/",
+    "timeoutMs": 300000
+  },
+  "teardown": [
+    [
+      "docker",
+      "compose",
+      "-p",
+      "{project}",
+      "-f",
+      "{compose}",
+      "down",
+      "-v",
+      "--remove-orphans"
+    ]
+  ],
+  "frontend": [
+    "front/src/**",
+    "front/public/**"
+  ],
+  "fixScope": [
+    "back",
+    "front/src"
+  ]
+}
