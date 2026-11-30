@@ -1,0 +1,10 @@
+.git/
+**/.env
+**/node_modules/
+front/dist/
+front/.angular/
+front/src/environments/
+back/bin/
+back/obj/
+back/*.db*
+.DS_Store
