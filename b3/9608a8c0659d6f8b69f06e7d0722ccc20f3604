@@ -1,0 +1,26 @@
+.dockerignore
+  s_47745f816b3072::t_f01766a8086cf9 1-10
+compose.yaml
+  s_47745f816b3072::t_1de8ac513ca677 1-9
+README.md
+  s_47745f816b3072::t_8ead9bee80d7ca 43-48
+Dockerfile
+  s_47745f816b3072::t_3d066845370c86 1-22,24-29
+  s_47745f816b3072::t_3fae9b2e3cc49f 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b39608a8c0659d6f8b69f06e7d0722ccc20f3604",
+  "prompts": {},
+  "sessions": {
+    "s_47745f816b3072": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6218c8ca-e745-4e40-98be-9770ae4c6c60",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jonathan Jayet <github@jayet.io>"
+    }
+  }
+}
