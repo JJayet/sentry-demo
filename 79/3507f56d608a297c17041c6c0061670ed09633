@@ -1,0 +1,109 @@
+.gitignore
+  s_bb2da7b5f8d1b8::t_86b48fb03cb176 1-11
+README.md
+  s_24d1cc9ca5cbce::t_aa952c85cda288 1-52
+back/.env.example
+  s_bb2da7b5f8d1b8::t_ef7faded617e9b 1-3
+back/Data/AppDb.cs
+  s_24d1cc9ca5cbce::t_5724e0d12451c0 1-59
+back/Data/Seed.cs
+  s_24d1cc9ca5cbce::t_c2884a39f88051 1-43
+back/DotEnv.cs
+  s_24d1cc9ca5cbce::t_39f7f4d55b46b5 1-24
+back/Endpoints/FundEndpoints.cs
+  s_24d1cc9ca5cbce::t_5f4b31135991a9 1-50
+back/Endpoints/SubscriptionEndpoints.cs
+  s_24d1cc9ca5cbce::t_3d1bf4b0f84013 1-42
+back/Lfde.SentryDemo.Api.csproj
+  s_bb2da7b5f8d1b8::t_25a3efdbe35b1f 1-14
+back/PartnerContextMiddleware.cs
+  s_24d1cc9ca5cbce::t_108d59cfcfcce8 1-25
+back/Properties/launchSettings.json
+  s_bb2da7b5f8d1b8::t_4968284213c0f9 1-23
+back/appsettings.Development.json
+  s_bb2da7b5f8d1b8::t_323fb84003bf65 1-8
+back/appsettings.json
+  s_bb2da7b5f8d1b8::t_1b1c5e728dac56 1-9
+back/global.json
+  s_bb2da7b5f8d1b8::t_d886894c4187d6 1-3
+front/.editorconfig
+  s_bb2da7b5f8d1b8::t_5290258b34b968 1-17
+front/.env.example
+  s_bb2da7b5f8d1b8::t_9e73586fb624b4 1-6
+front/.gitignore
+  s_bb2da7b5f8d1b8::t_aee8ef9a9124a6 1-48
+front/.prettierrc
+  s_bb2da7b5f8d1b8::t_09f552fb1ef49d 1-12
+front/.vscode/extensions.json
+  s_bb2da7b5f8d1b8::t_e6b7fae447ecb5 1-4
+front/.vscode/launch.json
+  s_bb2da7b5f8d1b8::t_03178dc60e7e8e 1-20
+front/.vscode/tasks.json
+  s_bb2da7b5f8d1b8::t_300e6ab8ddaa88 1-42
+front/README.md
+  s_bb2da7b5f8d1b8::t_5601b01ca2b78e 1-59
+front/package-lock.json
+  s_bb2da7b5f8d1b8::t_6af4dbdf64311c 1-6241
+front/package.json
+  s_bb2da7b5f8d1b8::t_69b954ae88bf3c 1-35
+front/proxy.conf.json
+  s_24d1cc9ca5cbce::t_e7bbfd99b27272 1-6
+front/scripts/env.mjs
+  s_24d1cc9ca5cbce::t_32577c65bf0b45 1-27
+front/scripts/upload-sourcemaps.sh
+  s_bb2da7b5f8d1b8::t_0169fb2522a2c0 1-18
+front/src/app/app.config.ts
+  s_24d1cc9ca5cbce::t_839a480522635e 1-25
+front/src/app/app.routes.ts
+  s_24d1cc9ca5cbce::t_dc9a708225a0eb 1-11
+front/src/app/app.ts
+  s_24d1cc9ca5cbce::t_6f94f5a1e6586b 1-30
+front/src/app/core/api.service.ts
+  s_24d1cc9ca5cbce::t_88f4a0ee58da7c 1-41
+front/src/app/core/partner.interceptor.ts
+  s_24d1cc9ca5cbce::t_731f4863465927 1-13
+front/src/app/core/partner.service.ts
+  s_24d1cc9ca5cbce::t_880d627f55bc86 1-36
+front/src/app/pages/funds.page.ts
+  s_24d1cc9ca5cbce::t_dac3a40c0043f0 1-82
+front/src/app/pages/portfolio.page.ts
+  s_24d1cc9ca5cbce::t_5f4b3376c7704d 1-38
+front/src/app/pages/subscribe.page.ts
+  s_24d1cc9ca5cbce::t_1ac658f2c10f64 1-56
+front/src/index.html
+  s_bb2da7b5f8d1b8::t_a44179b71894c6 1-13
+front/src/main.ts
+  s_bb2da7b5f8d1b8::t_6b037f57a73994 1-34
+front/src/styles.scss
+  s_24d1cc9ca5cbce::t_07cd3f6e439f83 1-52
+front/tsconfig.app.json
+  s_bb2da7b5f8d1b8::t_86abbb6ff4b80d 1-14
+front/tsconfig.json
+  s_bb2da7b5f8d1b8::t_e29df852e30ef9 1-28
+front/tsconfig.spec.json
+  s_bb2da7b5f8d1b8::t_dcb75952f0b82e 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "793507f56d608a297c17041c6c0061670ed09633",
+  "prompts": {},
+  "sessions": {
+    "s_24d1cc9ca5cbce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b155cdfb-5262-4ddd-bfda-7919b0bc0937",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jonathan Jayet <github@jayet.io>"
+    },
+    "s_bb2da7b5f8d1b8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20495cc6-82bf-428b-9c29-c153c6e43358",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jonathan Jayet <github@jayet.io>"
+    }
+  }
+}
