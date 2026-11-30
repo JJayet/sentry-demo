@@ -40,6 +40,12 @@ cd back && dotnet run --launch-profile http      # http://localhost:5080
 cd front && npm start                            # http://localhost:4200 (proxy /api → 5080)
 ```
 
+**Docker** (une image : le build Angular servi par l'API, Sentry désactivé sans DSN) :
+
+```sh
+docker compose up --build                        # http://localhost:5080
+```
+
 La base SQLite est recréée à chaque démarrage du back.
 
 ## Taux d'échantillonnage

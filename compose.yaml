@@ -1,0 +1,9 @@
+# docker compose up --build, then http://localhost:5080
+services:
+  app:
+    build: .
+    environment:
+      SENTRY_DSN: ${SENTRY_DSN:-}
+    ports:
+      # The host address and port can be overridden: a sandbox picks a free port.
+      - "${APP_BIND_ADDRESS:-127.0.0.1}:${APP_PORT:-5080}:5080"
